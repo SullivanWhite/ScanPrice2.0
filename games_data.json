@@ -1,81 +1,314 @@
 {
-  "generated_at": "2026-11-27T17:25:46.478649",
+  "generated_at": "2026-11-28T16:08:25.892105",
   "total": 2376,
-  "total_raw": 2683,
+  "total_raw": 2693,
   "games": [
     {
-      "name": "Anverso Reverso",
+      "name": "Pre-pedido-15%",
       "is_new": 0,
-      "first_seen": "2026-11-26T17:39:19.678658",
+      "first_seen": "2026-11-28T16:07:08.497000",
       "prices": [
         {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61886-anverso-reverso-8436578815210.html",
-          "price": 10.0,
-          "original_price": 25.0,
-          "discount_pct": 60.0,
-          "scraped_at": "2026-11-26T17:39:19.678658",
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60802-sendero-a-la-gloria-los-picosgrymm-castellano.html",
+          "price": 51.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-28T16:07:08.497000",
           "history": [
             {
-              "price": 10.0,
-              "original_price": 25.0,
-              "discount_pct": 60.0,
-              "date": "2026-11-26"
+              "price": 51.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-28"
             }
           ]
         },
         {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61886-anverso-reverso-6288104299917.html",
-          "price": 10.0,
-          "original_price": 25.0,
-          "discount_pct": 60.0,
-          "scraped_at": "2026-11-25T17:54:25.741577",
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60803-path-to-glory-the-grymmpeaks-ingles.html",
+          "price": 51.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-28T16:07:08.494133",
           "history": [
             {
-              "price": 10.0,
-              "original_price": 25.0,
-              "discount_pct": 60.0,
-              "date": "2026-11-25"
+              "price": 51.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-28"
             }
           ]
         },
         {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61886-anverso-reverso.html",
-          "price": 22.5,
-          "original_price": 25.0,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-11-09T17:23:47.469305",
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60804-battletome-seraphon-castellano.html",
+          "price": 51.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-28T16:07:08.491311",
           "history": [
             {
-              "price": 22.5,
-              "original_price": 25.0,
-              "discount_pct": 10.0,
-              "date": "2026-11-09"
+              "price": 51.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-28"
             }
           ]
-        }
-      ]
-    },
-    {
-      "name": "Cthulhu Death May Die: Dados Extras",
-      "is_new": 0,
-      "first_seen": "2026-11-26T17:39:16.687531",
-      "prices": [
+        },
         {
-          "source": "mathom",
-          "url": "https://mathom.es/es/cthulhu-death-may-die/50030-cthulhu-death-may-die-dados-extras-841333143497.html",
-          "price": 8.99,
-          "original_price": 9.99,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-11-26T17:39:16.687531",
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60805-battletome-seraphon-ingles.html",
+          "price": 51.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-28T16:07:08.488334",
           "history": [
             {
-              "price": 8.99,
-              "original_price": 9.99,
-              "discount_pct": 10.0,
-              "date": "2026-11-26"
+              "price": 51.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60806-seraphon-warscrolls-castellano.html",
+          "price": 29.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-28T16:07:08.485562",
+          "history": [
+            {
+              "price": 29.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60807-seraphon-warscrolls-ingles.html",
+          "price": 29.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-28T16:07:08.482653",
+          "history": [
+            {
+              "price": 29.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60809-seraphon-tetaxi-el-bendecido.html",
+          "price": 74.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-28T16:07:08.477043",
+          "history": [
+            {
+              "price": 74.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60810-seraphon-los-cuernos-de-quetzl.html",
+          "price": 83.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-28T16:07:08.473572",
+          "history": [
+            {
+              "price": 83.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60811-punta-de-lanza-zarpas-de-tepok.html",
+          "price": 125.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-28T16:07:08.469936",
+          "history": [
+            {
+              "price": 125.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60621-sobre-de-juego-de-nauctis-the-sunken-realm-ingles-1.html",
+          "price": 5.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.854977",
+          "history": [
+            {
+              "price": 5.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60622-sobre-de-juego-de-nauctis-the-sunken-realm-castellano-1.html",
+          "price": 5.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.853985",
+          "history": [
+            {
+              "price": 5.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60628-bundle-de-marvel-darkhold-destiny-ingles.html",
+          "price": 74.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.847850",
+          "history": [
+            {
+              "price": 74.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60630-sobre-de-juego-de-marvel-darkhold-destiny-ingles-1.html",
+          "price": 6.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.845679",
+          "history": [
+            {
+              "price": 6.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60631-sobre-de-juego-de-marvel-darkhold-destiny-castellano-1.html",
+          "price": 6.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.844504",
+          "history": [
+            {
+              "price": 6.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60632-pack-4-magic-the-gathering-cajas-de-escena-marvel-darkhold-destiny-ingles-2.html",
+          "price": 177.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.843465",
+          "history": [
+            {
+              "price": 177.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60450-tomb-kings-of-khemri-host-of-nehekhara-army-reinforcement-set.html",
+          "price": 177.5,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:42.006624",
+          "history": [
+            {
+              "price": 177.5,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60465-necromunda-orlock-road-warriors.html",
+          "price": 43.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:41.998758",
+          "history": [
+            {
+              "price": 43.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60466-necromunda-orlock-road-sergeants-cyber-mastiffs.html",
+          "price": 43.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:41.996551",
+          "history": [
+            {
+              "price": 43.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60467-necromunda-orlock-ogryn-minders.html",
+          "price": 36.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:41.993792",
+          "history": [
+            {
+              "price": 36.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
             }
           ]
         }
@@ -84,8 +317,24 @@
     {
       "name": "Pre-pedido",
       "is_new": 0,
-      "first_seen": "2026-11-25T17:56:14.343154",
+      "first_seen": "2026-11-28T16:07:08.479896",
       "prices": [
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60808-age-of-sigmar-seraphon-dice-16-dados.html",
+          "price": 26.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-28T16:07:08.479896",
+          "history": [
+            {
+              "price": 26.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-28"
+            }
+          ]
+        },
         {
           "source": "goblintrader",
           "url": "https://goblintrader.es/es/60813-cutebee-miniature-house-kissa-coffee-262-piezas.html",
@@ -1129,6 +1378,84 @@
       ]
     },
     {
+      "name": "Anverso Reverso",
+      "is_new": 0,
+      "first_seen": "2026-11-26T17:39:19.678658",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61886-anverso-reverso-8436578815210.html",
+          "price": 10.0,
+          "original_price": 25.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-11-26T17:39:19.678658",
+          "history": [
+            {
+              "price": 10.0,
+              "original_price": 25.0,
+              "discount_pct": 60.0,
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61886-anverso-reverso-6288104299917.html",
+          "price": 10.0,
+          "original_price": 25.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-11-25T17:54:25.741577",
+          "history": [
+            {
+              "price": 10.0,
+              "original_price": 25.0,
+              "discount_pct": 60.0,
+              "date": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61886-anverso-reverso.html",
+          "price": 22.5,
+          "original_price": 25.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-11-09T17:23:47.469305",
+          "history": [
+            {
+              "price": 22.5,
+              "original_price": 25.0,
+              "discount_pct": 10.0,
+              "date": "2026-11-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cthulhu Death May Die: Dados Extras",
+      "is_new": 0,
+      "first_seen": "2026-11-26T17:39:16.687531",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/cthulhu-death-may-die/50030-cthulhu-death-may-die-dados-extras-841333143497.html",
+          "price": 8.99,
+          "original_price": 9.99,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-11-26T17:39:16.687531",
+          "history": [
+            {
+              "price": 8.99,
+              "original_price": 9.99,
+              "discount_pct": 10.0,
+              "date": "2026-11-26"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "Cthulhu Death May Die: Expansion Temporada 4",
       "is_new": 0,
       "first_seen": "2026-11-25T17:55:53.962907",
@@ -1862,173 +2189,6 @@
               "original_price": 45.0,
               "discount_pct": 12.0,
               "date": "2026-11-18"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Pre-pedido-15%",
-      "is_new": 0,
-      "first_seen": "2026-11-17T16:51:30.854977",
-      "prices": [
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60621-sobre-de-juego-de-nauctis-the-sunken-realm-ingles-1.html",
-          "price": 5.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.854977",
-          "history": [
-            {
-              "price": 5.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60622-sobre-de-juego-de-nauctis-the-sunken-realm-castellano-1.html",
-          "price": 5.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.853985",
-          "history": [
-            {
-              "price": 5.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60628-bundle-de-marvel-darkhold-destiny-ingles.html",
-          "price": 74.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.847850",
-          "history": [
-            {
-              "price": 74.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60630-sobre-de-juego-de-marvel-darkhold-destiny-ingles-1.html",
-          "price": 6.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.845679",
-          "history": [
-            {
-              "price": 6.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60631-sobre-de-juego-de-marvel-darkhold-destiny-castellano-1.html",
-          "price": 6.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.844504",
-          "history": [
-            {
-              "price": 6.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60632-pack-4-magic-the-gathering-cajas-de-escena-marvel-darkhold-destiny-ingles-2.html",
-          "price": 177.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.843465",
-          "history": [
-            {
-              "price": 177.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60450-tomb-kings-of-khemri-host-of-nehekhara-army-reinforcement-set.html",
-          "price": 177.5,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:42.006624",
-          "history": [
-            {
-              "price": 177.5,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60465-necromunda-orlock-road-warriors.html",
-          "price": 43.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:41.998758",
-          "history": [
-            {
-              "price": 43.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60466-necromunda-orlock-road-sergeants-cyber-mastiffs.html",
-          "price": 43.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:41.996551",
-          "history": [
-            {
-              "price": 43.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60467-necromunda-orlock-ogryn-minders.html",
-          "price": 36.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:41.993792",
-          "history": [
-            {
-              "price": 36.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
             }
           ]
         }
