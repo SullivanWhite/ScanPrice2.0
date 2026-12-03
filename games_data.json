@@ -1,8 +1,255 @@
 {
-  "generated_at": "2026-12-02T04:18:29.726380",
+  "generated_at": "2026-12-03T08:56:39.160007",
   "total": 2379,
-  "total_raw": 2700,
+  "total_raw": 2701,
   "games": [
+    {
+      "name": "Pre-pedido-10%",
+      "is_new": 0,
+      "first_seen": "2026-12-03T08:55:23.644409",
+      "prices": [
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60820-mcp-captain-america-the-avengers.html",
+          "price": 59.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-12-03T08:55:23.644409",
+          "history": [
+            {
+              "price": 59.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60740-militant-monks-24.html",
+          "price": 38.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-20T16:02:08.293314",
+          "history": [
+            {
+              "price": 38.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-20"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60796-warring-states-unarmored-infantry-24.html",
+          "price": 34.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-20T16:02:08.260287",
+          "history": [
+            {
+              "price": 34.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-20"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60797-warring-states-cavalry-12.html",
+          "price": 34.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-20T16:02:08.258025",
+          "history": [
+            {
+              "price": 34.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-20"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60798-warring-states-chariots-and-command.html",
+          "price": 34.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-20T16:02:08.255185",
+          "history": [
+            {
+              "price": 34.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-20"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60641-starcraft-two-player-starter-set-purification-ingles.html",
+          "price": 199.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-18T16:22:42.493048",
+          "history": [
+            {
+              "price": 199.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-18"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60646-carrera-de-granjas.html",
+          "price": 49.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-18T16:22:42.487743",
+          "history": [
+            {
+              "price": 49.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-18"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60648-mcp-nefarious-lawbreakers-character-pack.html",
+          "price": 59.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-18T16:22:42.482944",
+          "history": [
+            {
+              "price": 59.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-18"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60650-swl-b1-battle-droid-upgrades.html",
+          "price": 34.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-18T16:22:42.477059",
+          "history": [
+            {
+              "price": 34.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-18"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60619-bundle-de-nauctis-the-sunken-realm-ingles.html",
+          "price": 59.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.856924",
+          "history": [
+            {
+              "price": 59.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60639-heretic-naval-raiders.html",
+          "price": 34.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.835982",
+          "history": [
+            {
+              "price": 34.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60640-leper-pilgrims.html",
+          "price": 34.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.834974",
+          "history": [
+            {
+              "price": 34.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60641-starcraft-two-player-starter-set-purification.html",
+          "price": 199.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.833933",
+          "history": [
+            {
+              "price": 199.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60642-starcraft-firebat-terran.html",
+          "price": 44.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.831520",
+          "history": [
+            {
+              "price": 44.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60449-the-old-world-tomb-kings-of-khemri-dice.html",
+          "price": 36.5,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:42.008457",
+          "history": [
+            {
+              "price": 36.5,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Mint Delivery",
       "is_new": 0,
@@ -1937,237 +2184,6 @@
               "original_price": 34.99,
               "discount_pct": 10.0,
               "date": "2026-11-25"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Pre-pedido-10%",
-      "is_new": 0,
-      "first_seen": "2026-11-20T16:02:08.293314",
-      "prices": [
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60740-militant-monks-24.html",
-          "price": 38.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-20T16:02:08.293314",
-          "history": [
-            {
-              "price": 38.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-20"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60796-warring-states-unarmored-infantry-24.html",
-          "price": 34.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-20T16:02:08.260287",
-          "history": [
-            {
-              "price": 34.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-20"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60797-warring-states-cavalry-12.html",
-          "price": 34.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-20T16:02:08.258025",
-          "history": [
-            {
-              "price": 34.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-20"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60798-warring-states-chariots-and-command.html",
-          "price": 34.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-20T16:02:08.255185",
-          "history": [
-            {
-              "price": 34.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-20"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60641-starcraft-two-player-starter-set-purification-ingles.html",
-          "price": 199.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-18T16:22:42.493048",
-          "history": [
-            {
-              "price": 199.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-18"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60646-carrera-de-granjas.html",
-          "price": 49.99,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-18T16:22:42.487743",
-          "history": [
-            {
-              "price": 49.99,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-18"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60648-mcp-nefarious-lawbreakers-character-pack.html",
-          "price": 59.99,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-18T16:22:42.482944",
-          "history": [
-            {
-              "price": 59.99,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-18"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60650-swl-b1-battle-droid-upgrades.html",
-          "price": 34.99,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-18T16:22:42.477059",
-          "history": [
-            {
-              "price": 34.99,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-18"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60619-bundle-de-nauctis-the-sunken-realm-ingles.html",
-          "price": 59.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.856924",
-          "history": [
-            {
-              "price": 59.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60639-heretic-naval-raiders.html",
-          "price": 34.99,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.835982",
-          "history": [
-            {
-              "price": 34.99,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60640-leper-pilgrims.html",
-          "price": 34.99,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.834974",
-          "history": [
-            {
-              "price": 34.99,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60641-starcraft-two-player-starter-set-purification.html",
-          "price": 199.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.833933",
-          "history": [
-            {
-              "price": 199.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60642-starcraft-firebat-terran.html",
-          "price": 44.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.831520",
-          "history": [
-            {
-              "price": 44.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60449-the-old-world-tomb-kings-of-khemri-dice.html",
-          "price": 36.5,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:42.008457",
-          "history": [
-            {
-              "price": 36.5,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
             }
           ]
         }
@@ -31934,12 +31950,6 @@
           "discount_pct": 12.0,
           "scraped_at": "2026-12-02T04:15:07.191652",
           "history": [
-            {
-              "price": 83.6,
-              "original_price": 95.0,
-              "discount_pct": 12.0,
-              "date": "2026-05-22"
-            },
             {
               "price": 88.0,
               "original_price": 100.0,
