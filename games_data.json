@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-03T08:56:39.160007",
-  "total": 2379,
-  "total_raw": 2701,
+  "generated_at": "2026-12-04T15:51:18.896417",
+  "total": 2380,
+  "total_raw": 2702,
   "games": [
+    {
+      "name": "Pilgrims: Curiosas Aventuras",
+      "is_new": 0,
+      "first_seen": "2026-12-04T15:49:32.528907",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62119-pilgrims-curiosas-aventuras-8421005001793.html",
+          "price": 35.16,
+          "original_price": 39.95,
+          "discount_pct": 12.0,
+          "scraped_at": "2026-12-04T15:49:32.528907",
+          "history": [
+            {
+              "price": 35.16,
+              "original_price": 39.95,
+              "discount_pct": 12.0,
+              "date": "2026-12-04"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Pre-pedido-10%",
       "is_new": 0,
