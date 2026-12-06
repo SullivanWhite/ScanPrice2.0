@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-05T16:19:37.188716",
-  "total": 2380,
-  "total_raw": 2713,
+  "generated_at": "2026-12-06T16:20:08.600806",
+  "total": 2381,
+  "total_raw": 2714,
   "games": [
+    {
+      "name": "Tensión",
+      "is_new": 0,
+      "first_seen": "2026-12-06T16:16:57.923994",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62180-tension-8436572391581.html",
+          "price": 22.46,
+          "original_price": 24.95,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-06T16:16:57.923994",
+          "history": [
+            {
+              "price": 22.46,
+              "original_price": 24.95,
+              "discount_pct": 10.0,
+              "date": "2026-12-06"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Pre-pedido-15%",
       "is_new": 0,
