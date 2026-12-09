@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:29:52.682980",
+  "generated_at": "2026-12-09T22:18:49.945311",
   "total": 2381,
   "total_raw": 2714,
   "games": [
@@ -3853,16 +3853,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/otros-juegos-de-tablero/61941-pipeline.html",
-          "price": 55.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-10T15:31:59.898026",
+          "price": 27.5,
+          "original_price": 55.0,
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-09T22:15:26.751919",
           "history": [
             {
               "price": 55.0,
               "original_price": null,
               "discount_pct": null,
               "date": "2026-11-10"
+            },
+            {
+              "price": 27.5,
+              "original_price": 55.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-09"
             }
           ]
         }
@@ -3876,16 +3882,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/otros-juegos-de-tablero/61942-pipeline-mercados-emergentes.html",
-          "price": 27.0,
+          "price": 15.0,
           "original_price": 30.0,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-11-10T15:31:59.894883",
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-09T22:15:26.748971",
           "history": [
             {
               "price": 27.0,
               "original_price": 30.0,
               "discount_pct": 10.0,
               "date": "2026-11-10"
+            },
+            {
+              "price": 15.0,
+              "original_price": 30.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-09"
             }
           ]
         }
