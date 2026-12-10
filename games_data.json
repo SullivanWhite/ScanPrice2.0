@@ -1,8 +1,252 @@
 {
-  "generated_at": "2026-12-09T22:18:49.945311",
-  "total": 2381,
-  "total_raw": 2714,
+  "generated_at": "2026-12-10T23:59:19.175809",
+  "total": 2386,
+  "total_raw": 2722,
   "games": [
+    {
+      "name": "Hormigas",
+      "is_new": 0,
+      "first_seen": "2026-12-10T23:56:19.839253",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61132-hormigas-8436623243463.html",
+          "price": 52.8,
+          "original_price": 60.0,
+          "discount_pct": 12.0,
+          "scraped_at": "2026-12-10T23:56:19.839253",
+          "history": [
+            {
+              "price": 52.8,
+              "original_price": 60.0,
+              "discount_pct": 12.0,
+              "date": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pipeline",
+      "is_new": 0,
+      "first_seen": "2026-12-10T23:56:19.817298",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61941-pipeline-8436578811717.html",
+          "price": 27.5,
+          "original_price": 55.0,
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-10T23:56:19.817298",
+          "history": [
+            {
+              "price": 27.5,
+              "original_price": 55.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61941-pipeline.html",
+          "price": 27.5,
+          "original_price": 55.0,
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-09T22:15:26.751919",
+          "history": [
+            {
+              "price": 55.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-10"
+            },
+            {
+              "price": 27.5,
+              "original_price": 55.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pipeline: Mercados Emergentes",
+      "is_new": 0,
+      "first_seen": "2026-12-10T23:56:19.815659",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61942-pipeline-mercados-emergentes-8436578813872.html",
+          "price": 15.0,
+          "original_price": 30.0,
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-10T23:56:19.815659",
+          "history": [
+            {
+              "price": 15.0,
+              "original_price": 30.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61942-pipeline-mercados-emergentes.html",
+          "price": 15.0,
+          "original_price": 30.0,
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-09T22:15:26.748971",
+          "history": [
+            {
+              "price": 27.0,
+              "original_price": 30.0,
+              "discount_pct": 10.0,
+              "date": "2026-11-10"
+            },
+            {
+              "price": 15.0,
+              "original_price": 30.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "World Order: Promo Pack",
+      "is_new": 0,
+      "first_seen": "2026-12-10T23:56:19.812197",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62217-world-order-promo-pack-8437022228761.html",
+          "price": 6.29,
+          "original_price": 6.99,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-10T23:56:19.812197",
+          "history": [
+            {
+              "price": 6.29,
+              "original_price": 6.99,
+              "discount_pct": 10.0,
+              "date": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lisboa (Deluxe)",
+      "is_new": 0,
+      "first_seen": "2026-12-10T23:56:19.809456",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/inicio/45277-lisboa-deluxe-8436578813018.html",
+          "price": 135.0,
+          "original_price": 150.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-10T23:56:19.809456",
+          "history": [
+            {
+              "price": 135.0,
+              "original_price": 150.0,
+              "discount_pct": 10.0,
+              "date": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "El Almacen de Wilmot",
+      "is_new": 0,
+      "first_seen": "2026-12-10T23:56:16.914224",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62216-el-almacen-de-wilmot-8495390976844.html",
+          "price": 35.2,
+          "original_price": 40.0,
+          "discount_pct": 12.0,
+          "scraped_at": "2026-12-10T23:56:16.914224",
+          "history": [
+            {
+              "price": 35.2,
+              "original_price": 40.0,
+              "discount_pct": 12.0,
+              "date": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pasteles",
+      "is_new": 0,
+      "first_seen": "2026-12-10T23:56:16.911982",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61887-pasteles-8495390976820.html",
+          "price": 31.5,
+          "original_price": 35.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-10T23:56:16.911982",
+          "history": [
+            {
+              "price": 31.5,
+              "original_price": 35.0,
+              "discount_pct": 10.0,
+              "date": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Endeavor: La Era de la Expansión",
+      "is_new": 0,
+      "first_seen": "2026-12-10T23:56:16.902522",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62031-endeavor-la-era-de-la-expansion-8436578811557.html",
+          "price": 12.5,
+          "original_price": 25.0,
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-10T23:56:16.902522",
+          "history": [
+            {
+              "price": 12.5,
+              "original_price": 25.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/endeavor/43552-endeavor-la-era-de-la-expansion-8436578811557.html",
+          "price": 20.0,
+          "original_price": 25.0,
+          "discount_pct": 20.0,
+          "scraped_at": "2026-11-18T16:22:20.758032",
+          "history": [
+            {
+              "price": 20.0,
+              "original_price": 25.0,
+              "discount_pct": 20.0,
+              "date": "2026-11-18"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Tensión",
       "is_new": 0,
@@ -2642,29 +2886,6 @@
       ]
     },
     {
-      "name": "Endeavor: La Era de la Expansión",
-      "is_new": 0,
-      "first_seen": "2026-11-18T16:22:20.758032",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/endeavor/43552-endeavor-la-era-de-la-expansion-8436578811557.html",
-          "price": 20.0,
-          "original_price": 25.0,
-          "discount_pct": 20.0,
-          "scraped_at": "2026-11-18T16:22:20.758032",
-          "history": [
-            {
-              "price": 20.0,
-              "original_price": 25.0,
-              "discount_pct": 20.0,
-              "date": "2026-11-18"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "Boss Fighters QR",
       "is_new": 0,
       "first_seen": "2026-11-18T16:20:44.361992",
@@ -3846,64 +4067,6 @@
       ]
     },
     {
-      "name": "Pipeline",
-      "is_new": 0,
-      "first_seen": "2026-11-10T15:31:59.898026",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61941-pipeline.html",
-          "price": 27.5,
-          "original_price": 55.0,
-          "discount_pct": 50.0,
-          "scraped_at": "2026-12-09T22:15:26.751919",
-          "history": [
-            {
-              "price": 55.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-10"
-            },
-            {
-              "price": 27.5,
-              "original_price": 55.0,
-              "discount_pct": 50.0,
-              "date": "2026-12-09"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Pipeline: Mercados Emergentes",
-      "is_new": 0,
-      "first_seen": "2026-11-10T15:31:59.894883",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61942-pipeline-mercados-emergentes.html",
-          "price": 15.0,
-          "original_price": 30.0,
-          "discount_pct": 50.0,
-          "scraped_at": "2026-12-09T22:15:26.748971",
-          "history": [
-            {
-              "price": 27.0,
-              "original_price": 30.0,
-              "discount_pct": 10.0,
-              "date": "2026-11-10"
-            },
-            {
-              "price": 15.0,
-              "original_price": 30.0,
-              "discount_pct": 50.0,
-              "date": "2026-12-09"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "Cosmopulpo",
       "is_new": 0,
       "first_seen": "2026-11-09T17:23:47.467262",
@@ -4963,16 +5126,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/endeavor/43558-endeavor-dominio-y-controla-tu-destino-micro-expansion.html",
-          "price": 4.8,
+          "price": 3.0,
           "original_price": 6.0,
-          "discount_pct": 20.0,
-          "scraped_at": "2026-10-30T13:59:50.293703",
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-10T23:56:19.814605",
           "history": [
             {
               "price": 4.8,
               "original_price": 6.0,
               "discount_pct": 20.0,
               "date": "2026-10-30"
+            },
+            {
+              "price": 3.0,
+              "original_price": 6.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-10"
             }
           ]
         }
@@ -31702,16 +31871,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/otros-juegos-de-tablero/59185-leviathan-wilds-8495390903741.html",
-          "price": 61.56,
-          "original_price": 69.95,
+          "price": 61.6,
+          "original_price": 70.0,
           "discount_pct": 12.0,
-          "scraped_at": "2026-05-22T06:01:06.215341",
+          "scraped_at": "2026-12-10T23:56:19.837073",
           "history": [
             {
               "price": 61.56,
               "original_price": 69.95,
               "discount_pct": 12.0,
               "date": "2026-05-22"
+            },
+            {
+              "price": 61.6,
+              "original_price": 70.0,
+              "discount_pct": 12.0,
+              "date": "2026-12-10"
             }
           ]
         }
@@ -39338,16 +39513,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/otros-juegos-de-tablero/55287-pueblo-8436578816859.html",
-          "price": 35.2,
+          "price": 16.0,
           "original_price": 40.0,
-          "discount_pct": 12.0,
-          "scraped_at": "2026-05-22T06:00:24.880893",
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-10T23:56:19.806771",
           "history": [
             {
               "price": 35.2,
               "original_price": 40.0,
               "discount_pct": 12.0,
               "date": "2026-05-22"
+            },
+            {
+              "price": 16.0,
+              "original_price": 40.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-10"
             }
           ]
         }
