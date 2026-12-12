@@ -1,8 +1,779 @@
 {
-  "generated_at": "2026-12-10T23:59:19.175809",
-  "total": 2386,
-  "total_raw": 2722,
+  "generated_at": "2026-12-12T00:25:02.380626",
+  "total": 2388,
+  "total_raw": 2739,
   "games": [
+    {
+      "name": "Pre-pedido-10%",
+      "is_new": 0,
+      "first_seen": "2026-12-12T00:23:48.951460",
+      "prices": [
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60839-corregidor-expansion-pack-alpha.html",
+          "price": 24.92,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-12-12T00:23:48.951460",
+          "history": [
+            {
+              "price": 24.92,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60840-yadu-troops.html",
+          "price": 27.65,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-12-12T00:23:48.949672",
+          "history": [
+            {
+              "price": 27.65,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60841-aleph-booster-pack-alpha.html",
+          "price": 24.92,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-12-12T00:23:48.947666",
+          "history": [
+            {
+              "price": 24.92,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60842-aleph-hero-penthesilea-amazon-warrioress.html",
+          "price": 13.84,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-12-12T00:23:48.945965",
+          "history": [
+            {
+              "price": 13.84,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60843-rotten-luck-wild-bill-wisteria-expansion-set.html",
+          "price": 30.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-12-12T00:23:48.944192",
+          "history": [
+            {
+              "price": 30.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60844-rasha-aoric.html",
+          "price": 27.13,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-12-12T00:23:48.942465",
+          "history": [
+            {
+              "price": 27.13,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60845-overseer.html",
+          "price": 16.6,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-12-12T00:23:48.940562",
+          "history": [
+            {
+              "price": 16.6,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60846-redcaps-officers.html",
+          "price": 21.6,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-12-12T00:23:48.938389",
+          "history": [
+            {
+              "price": 21.6,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60847-wts2-feat-tokens.html",
+          "price": 11.06,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-12-12T00:23:48.918271",
+          "history": [
+            {
+              "price": 11.06,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60820-mcp-captain-america-the-avengers.html",
+          "price": 59.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-12-03T08:55:23.644409",
+          "history": [
+            {
+              "price": 59.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60740-militant-monks-24.html",
+          "price": 38.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-20T16:02:08.293314",
+          "history": [
+            {
+              "price": 38.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-20"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60796-warring-states-unarmored-infantry-24.html",
+          "price": 34.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-20T16:02:08.260287",
+          "history": [
+            {
+              "price": 34.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-20"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60797-warring-states-cavalry-12.html",
+          "price": 34.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-20T16:02:08.258025",
+          "history": [
+            {
+              "price": 34.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-20"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60798-warring-states-chariots-and-command.html",
+          "price": 34.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-20T16:02:08.255185",
+          "history": [
+            {
+              "price": 34.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-20"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60641-starcraft-two-player-starter-set-purification-ingles.html",
+          "price": 199.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-18T16:22:42.493048",
+          "history": [
+            {
+              "price": 199.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-18"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60646-carrera-de-granjas.html",
+          "price": 49.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-18T16:22:42.487743",
+          "history": [
+            {
+              "price": 49.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-18"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60648-mcp-nefarious-lawbreakers-character-pack.html",
+          "price": 59.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-18T16:22:42.482944",
+          "history": [
+            {
+              "price": 59.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-18"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60650-swl-b1-battle-droid-upgrades.html",
+          "price": 34.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-18T16:22:42.477059",
+          "history": [
+            {
+              "price": 34.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-18"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60619-bundle-de-nauctis-the-sunken-realm-ingles.html",
+          "price": 59.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.856924",
+          "history": [
+            {
+              "price": 59.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60639-heretic-naval-raiders.html",
+          "price": 34.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.835982",
+          "history": [
+            {
+              "price": 34.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60640-leper-pilgrims.html",
+          "price": 34.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.834974",
+          "history": [
+            {
+              "price": 34.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60641-starcraft-two-player-starter-set-purification.html",
+          "price": 199.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.833933",
+          "history": [
+            {
+              "price": 199.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60642-starcraft-firebat-terran.html",
+          "price": 44.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-17T16:51:30.831520",
+          "history": [
+            {
+              "price": 44.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-17"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60449-the-old-world-tomb-kings-of-khemri-dice.html",
+          "price": 36.5,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:42.008457",
+          "history": [
+            {
+              "price": 36.5,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Black Rose: Duel Void (+Promo)",
+      "is_new": 0,
+      "first_seen": "2026-12-12T00:21:44.082198",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62230-black-rose-duel-void-promo-8052282855269.html",
+          "price": 35.1,
+          "original_price": 39.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-12T00:21:44.082198",
+          "history": [
+            {
+              "price": 35.1,
+              "original_price": 39.0,
+              "discount_pct": 10.0,
+              "date": "2026-12-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mint Control",
+      "is_new": 0,
+      "first_seen": "2026-12-12T00:21:44.079393",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61884-mint-control-8436578813247.html",
+          "price": 6.0,
+          "original_price": 15.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-12T00:21:44.079393",
+          "history": [
+            {
+              "price": 6.0,
+              "original_price": 15.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61884-mint-control-8957738015559.html",
+          "price": 6.0,
+          "original_price": 15.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-02T04:15:10.419058",
+          "history": [
+            {
+              "price": 6.0,
+              "original_price": 15.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61884-mint-control.html",
+          "price": 6.0,
+          "original_price": 15.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-11-26T17:40:49.834837",
+          "history": [
+            {
+              "price": 13.5,
+              "original_price": 15.0,
+              "discount_pct": 10.0,
+              "date": "2026-11-05"
+            },
+            {
+              "price": 6.0,
+              "original_price": 15.0,
+              "discount_pct": 60.0,
+              "date": "2026-11-26"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Endeavor: Dominio y Controla tu Destino (Micro-Expansión)",
+      "is_new": 0,
+      "first_seen": "2026-12-12T00:21:44.074655",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/endeavor/43558-endeavor-dominio-y-controla-tu-destino-micro-expansion-6842476184563.html",
+          "price": 3.0,
+          "original_price": 6.0,
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-12T00:21:44.074655",
+          "history": [
+            {
+              "price": 3.0,
+              "original_price": 6.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/endeavor/43558-endeavor-dominio-y-controla-tu-destino-micro-expansion.html",
+          "price": 3.0,
+          "original_price": 6.0,
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-10T23:56:19.814605",
+          "history": [
+            {
+              "price": 4.8,
+              "original_price": 6.0,
+              "discount_pct": 20.0,
+              "date": "2026-10-30"
+            },
+            {
+              "price": 3.0,
+              "original_price": 6.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "World Order: Promo Pack",
+      "is_new": 0,
+      "first_seen": "2026-12-12T00:21:40.920385",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62217-world-order-promo-pack-8437022228976.html",
+          "price": 6.29,
+          "original_price": 6.99,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-12T00:21:40.920385",
+          "history": [
+            {
+              "price": 6.29,
+              "original_price": 6.99,
+              "discount_pct": 10.0,
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62217-world-order-promo-pack-8437022228761.html",
+          "price": 6.29,
+          "original_price": 6.99,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-10T23:56:19.812197",
+          "history": [
+            {
+              "price": 6.29,
+              "original_price": 6.99,
+              "discount_pct": 10.0,
+              "date": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mint Cooperative",
+      "is_new": 0,
+      "first_seen": "2026-12-12T00:21:40.916690",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61870-mint-cooperative-8436578813261.html",
+          "price": 6.0,
+          "original_price": 15.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-12T00:21:40.916690",
+          "history": [
+            {
+              "price": 6.0,
+              "original_price": 15.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61870-mint-cooperative-5716299397503.html",
+          "price": 6.0,
+          "original_price": 15.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-02T04:15:10.416558",
+          "history": [
+            {
+              "price": 6.0,
+              "original_price": 15.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61870-mint-cooperative.html",
+          "price": 6.0,
+          "original_price": 15.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-11-26T17:40:49.838848",
+          "history": [
+            {
+              "price": 15.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-05"
+            },
+            {
+              "price": 6.0,
+              "original_price": 15.0,
+              "discount_pct": 60.0,
+              "date": "2026-11-26"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Disney Villainous: Treacherous Tides",
+      "is_new": 0,
+      "first_seen": "2026-12-12T00:21:40.913821",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/villainous/61529-disney-villainous-treacherous-tides-4005556248377.html",
+          "price": 17.99,
+          "original_price": 19.99,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-12T00:21:40.913821",
+          "history": [
+            {
+              "price": 17.99,
+              "original_price": 19.99,
+              "discount_pct": 10.0,
+              "date": "2026-12-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mint Delivery",
+      "is_new": 0,
+      "first_seen": "2026-12-12T00:21:40.910187",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61883-mint-delivery-8436578813254.html",
+          "price": 6.0,
+          "original_price": 15.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-12T00:21:40.910187",
+          "history": [
+            {
+              "price": 6.0,
+              "original_price": 15.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61883-mint-delivery-9704601073456.html",
+          "price": 6.0,
+          "original_price": 15.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-02T04:15:10.421015",
+          "history": [
+            {
+              "price": 6.0,
+              "original_price": 15.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61883-mint-delivery.html",
+          "price": 6.0,
+          "original_price": 15.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-11-26T17:40:49.836704",
+          "history": [
+            {
+              "price": 15.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-05"
+            },
+            {
+              "price": 13.5,
+              "original_price": 15.0,
+              "discount_pct": 10.0,
+              "date": "2026-11-11"
+            },
+            {
+              "price": 6.0,
+              "original_price": 15.0,
+              "discount_pct": 60.0,
+              "date": "2026-11-26"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mint Works",
+      "is_new": 0,
+      "first_seen": "2026-12-12T00:21:40.899252",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61871-mint-works-8436578813230.html",
+          "price": 6.0,
+          "original_price": 15.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-12T00:21:40.899252",
+          "history": [
+            {
+              "price": 6.0,
+              "original_price": 15.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61871-mint-works-6574158843160.html",
+          "price": 6.0,
+          "original_price": 15.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-02T04:15:07.199167",
+          "history": [
+            {
+              "price": 6.0,
+              "original_price": 15.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61871-mint-works.html",
+          "price": 6.0,
+          "original_price": 15.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-11-26T17:40:49.837775",
+          "history": [
+            {
+              "price": 13.5,
+              "original_price": 15.0,
+              "discount_pct": 10.0,
+              "date": "2026-11-05"
+            },
+            {
+              "price": 6.0,
+              "original_price": 15.0,
+              "discount_pct": 60.0,
+              "date": "2026-11-26"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Hormigas",
       "is_new": 0,
@@ -111,29 +882,6 @@
               "original_price": 30.0,
               "discount_pct": 50.0,
               "date": "2026-12-09"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "World Order: Promo Pack",
-      "is_new": 0,
-      "first_seen": "2026-12-10T23:56:19.812197",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/62217-world-order-promo-pack-8437022228761.html",
-          "price": 6.29,
-          "original_price": 6.99,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-12-10T23:56:19.812197",
-          "history": [
-            {
-              "price": 6.29,
-              "original_price": 6.99,
-              "discount_pct": 10.0,
-              "date": "2026-12-10"
             }
           ]
         }
@@ -1838,439 +2586,6 @@
               "original_price": 39.95,
               "discount_pct": 12.0,
               "date": "2026-12-04"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Pre-pedido-10%",
-      "is_new": 0,
-      "first_seen": "2026-12-03T08:55:23.644409",
-      "prices": [
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60820-mcp-captain-america-the-avengers.html",
-          "price": 59.99,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-12-03T08:55:23.644409",
-          "history": [
-            {
-              "price": 59.99,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-12-03"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60740-militant-monks-24.html",
-          "price": 38.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-20T16:02:08.293314",
-          "history": [
-            {
-              "price": 38.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-20"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60796-warring-states-unarmored-infantry-24.html",
-          "price": 34.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-20T16:02:08.260287",
-          "history": [
-            {
-              "price": 34.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-20"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60797-warring-states-cavalry-12.html",
-          "price": 34.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-20T16:02:08.258025",
-          "history": [
-            {
-              "price": 34.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-20"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60798-warring-states-chariots-and-command.html",
-          "price": 34.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-20T16:02:08.255185",
-          "history": [
-            {
-              "price": 34.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-20"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60641-starcraft-two-player-starter-set-purification-ingles.html",
-          "price": 199.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-18T16:22:42.493048",
-          "history": [
-            {
-              "price": 199.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-18"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60646-carrera-de-granjas.html",
-          "price": 49.99,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-18T16:22:42.487743",
-          "history": [
-            {
-              "price": 49.99,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-18"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60648-mcp-nefarious-lawbreakers-character-pack.html",
-          "price": 59.99,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-18T16:22:42.482944",
-          "history": [
-            {
-              "price": 59.99,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-18"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60650-swl-b1-battle-droid-upgrades.html",
-          "price": 34.99,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-18T16:22:42.477059",
-          "history": [
-            {
-              "price": 34.99,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-18"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60619-bundle-de-nauctis-the-sunken-realm-ingles.html",
-          "price": 59.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.856924",
-          "history": [
-            {
-              "price": 59.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60639-heretic-naval-raiders.html",
-          "price": 34.99,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.835982",
-          "history": [
-            {
-              "price": 34.99,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60640-leper-pilgrims.html",
-          "price": 34.99,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.834974",
-          "history": [
-            {
-              "price": 34.99,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60641-starcraft-two-player-starter-set-purification.html",
-          "price": 199.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.833933",
-          "history": [
-            {
-              "price": 199.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60642-starcraft-firebat-terran.html",
-          "price": 44.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-17T16:51:30.831520",
-          "history": [
-            {
-              "price": 44.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-17"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60449-the-old-world-tomb-kings-of-khemri-dice.html",
-          "price": 36.5,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:42.008457",
-          "history": [
-            {
-              "price": 36.5,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Mint Delivery",
-      "is_new": 0,
-      "first_seen": "2026-12-02T04:15:10.421015",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61883-mint-delivery-9704601073456.html",
-          "price": 6.0,
-          "original_price": 15.0,
-          "discount_pct": 60.0,
-          "scraped_at": "2026-12-02T04:15:10.421015",
-          "history": [
-            {
-              "price": 6.0,
-              "original_price": 15.0,
-              "discount_pct": 60.0,
-              "date": "2026-12-02"
-            }
-          ]
-        },
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61883-mint-delivery.html",
-          "price": 6.0,
-          "original_price": 15.0,
-          "discount_pct": 60.0,
-          "scraped_at": "2026-11-26T17:40:49.836704",
-          "history": [
-            {
-              "price": 15.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-05"
-            },
-            {
-              "price": 13.5,
-              "original_price": 15.0,
-              "discount_pct": 10.0,
-              "date": "2026-11-11"
-            },
-            {
-              "price": 6.0,
-              "original_price": 15.0,
-              "discount_pct": 60.0,
-              "date": "2026-11-26"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Mint Control",
-      "is_new": 0,
-      "first_seen": "2026-12-02T04:15:10.419058",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61884-mint-control-8957738015559.html",
-          "price": 6.0,
-          "original_price": 15.0,
-          "discount_pct": 60.0,
-          "scraped_at": "2026-12-02T04:15:10.419058",
-          "history": [
-            {
-              "price": 6.0,
-              "original_price": 15.0,
-              "discount_pct": 60.0,
-              "date": "2026-12-02"
-            }
-          ]
-        },
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61884-mint-control.html",
-          "price": 6.0,
-          "original_price": 15.0,
-          "discount_pct": 60.0,
-          "scraped_at": "2026-11-26T17:40:49.834837",
-          "history": [
-            {
-              "price": 13.5,
-              "original_price": 15.0,
-              "discount_pct": 10.0,
-              "date": "2026-11-05"
-            },
-            {
-              "price": 6.0,
-              "original_price": 15.0,
-              "discount_pct": 60.0,
-              "date": "2026-11-26"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Mint Cooperative",
-      "is_new": 0,
-      "first_seen": "2026-12-02T04:15:10.416558",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61870-mint-cooperative-5716299397503.html",
-          "price": 6.0,
-          "original_price": 15.0,
-          "discount_pct": 60.0,
-          "scraped_at": "2026-12-02T04:15:10.416558",
-          "history": [
-            {
-              "price": 6.0,
-              "original_price": 15.0,
-              "discount_pct": 60.0,
-              "date": "2026-12-02"
-            }
-          ]
-        },
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61870-mint-cooperative.html",
-          "price": 6.0,
-          "original_price": 15.0,
-          "discount_pct": 60.0,
-          "scraped_at": "2026-11-26T17:40:49.838848",
-          "history": [
-            {
-              "price": 15.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-05"
-            },
-            {
-              "price": 6.0,
-              "original_price": 15.0,
-              "discount_pct": 60.0,
-              "date": "2026-11-26"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Mint Works",
-      "is_new": 0,
-      "first_seen": "2026-12-02T04:15:07.199167",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61871-mint-works-6574158843160.html",
-          "price": 6.0,
-          "original_price": 15.0,
-          "discount_pct": 60.0,
-          "scraped_at": "2026-12-02T04:15:07.199167",
-          "history": [
-            {
-              "price": 6.0,
-              "original_price": 15.0,
-              "discount_pct": 60.0,
-              "date": "2026-12-02"
-            }
-          ]
-        },
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61871-mint-works.html",
-          "price": 6.0,
-          "original_price": 15.0,
-          "discount_pct": 60.0,
-          "scraped_at": "2026-11-26T17:40:49.837775",
-          "history": [
-            {
-              "price": 13.5,
-              "original_price": 15.0,
-              "discount_pct": 10.0,
-              "date": "2026-11-05"
-            },
-            {
-              "price": 6.0,
-              "original_price": 15.0,
-              "discount_pct": 60.0,
-              "date": "2026-11-26"
             }
           ]
         }
@@ -5113,35 +5428,6 @@
               "original_price": 65.0,
               "discount_pct": 50.0,
               "date": "2026-10-30"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Endeavor: Dominio y Controla tu Destino (Micro-Expansión)",
-      "is_new": 0,
-      "first_seen": "2026-10-30T13:59:50.293703",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/endeavor/43558-endeavor-dominio-y-controla-tu-destino-micro-expansion.html",
-          "price": 3.0,
-          "original_price": 6.0,
-          "discount_pct": 50.0,
-          "scraped_at": "2026-12-10T23:56:19.814605",
-          "history": [
-            {
-              "price": 4.8,
-              "original_price": 6.0,
-              "discount_pct": 20.0,
-              "date": "2026-10-30"
-            },
-            {
-              "price": 3.0,
-              "original_price": 6.0,
-              "discount_pct": 50.0,
-              "date": "2026-12-10"
             }
           ]
         }
@@ -31877,12 +32163,6 @@
           "scraped_at": "2026-12-10T23:56:19.837073",
           "history": [
             {
-              "price": 61.56,
-              "original_price": 69.95,
-              "discount_pct": 12.0,
-              "date": "2026-05-22"
-            },
-            {
               "price": 61.6,
               "original_price": 70.0,
               "discount_pct": 12.0,
@@ -39518,12 +39798,6 @@
           "discount_pct": 60.0,
           "scraped_at": "2026-12-10T23:56:19.806771",
           "history": [
-            {
-              "price": 35.2,
-              "original_price": 40.0,
-              "discount_pct": 12.0,
-              "date": "2026-05-22"
-            },
             {
               "price": 16.0,
               "original_price": 40.0,
