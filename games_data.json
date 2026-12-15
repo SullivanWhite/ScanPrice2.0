@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-13T22:47:52.404578",
-  "total": 2388,
-  "total_raw": 2739,
+  "generated_at": "2026-12-15T03:29:42.588748",
+  "total": 2390,
+  "total_raw": 2741,
   "games": [
+    {
+      "name": "Black Rose: Duel Lex (+Promo)",
+      "is_new": 0,
+      "first_seen": "2026-12-15T03:26:26.186424",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62229-black-rose-duel-lex-promo-8052282855252.html",
+          "price": 35.1,
+          "original_price": 39.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-15T03:26:26.186424",
+          "history": [
+            {
+              "price": 35.1,
+              "original_price": 39.0,
+              "discount_pct": 10.0,
+              "date": "2026-12-15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Final Girl : Temporada 3 (Miniaturas)",
+      "is_new": 0,
+      "first_seen": "2026-12-15T03:26:26.182052",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/final-girl/61207-final-girl-temporada-3-miniaturas-8436564815279.html",
+          "price": 22.46,
+          "original_price": 24.95,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-15T03:26:26.182052",
+          "history": [
+            {
+              "price": 22.46,
+              "original_price": 24.95,
+              "discount_pct": 10.0,
+              "date": "2026-12-15"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Pre-pedido-10%",
       "is_new": 0,
@@ -4665,10 +4711,10 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/otros-juegos-de-tablero/61885-21-juegos-de-divertinesia.html",
-          "price": 18.9,
+          "price": 8.5,
           "original_price": 21.0,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-11-09T17:23:47.458668",
+          "discount_pct": 59.0,
+          "scraped_at": "2026-12-15T03:26:26.174435",
           "history": [
             {
               "price": 21.0,
@@ -4681,6 +4727,12 @@
               "original_price": 21.0,
               "discount_pct": 10.0,
               "date": "2026-11-09"
+            },
+            {
+              "price": 8.5,
+              "original_price": 21.0,
+              "discount_pct": 59.0,
+              "date": "2026-12-15"
             }
           ]
         }
