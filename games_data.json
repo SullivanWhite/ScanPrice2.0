@@ -1,8 +1,298 @@
 {
-  "generated_at": "2026-12-16T02:56:35.332559",
-  "total": 2391,
-  "total_raw": 2742,
+  "generated_at": "2026-12-16T17:56:08.821864",
+  "total": 2398,
+  "total_raw": 2752,
   "games": [
+    {
+      "name": "World Order: Diplomacia y Dominio",
+      "is_new": 0,
+      "first_seen": "2026-12-16T17:52:59.133701",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62213-world-order-diplomacia-y-dominio-8437022228761.html",
+          "price": 17.99,
+          "original_price": 19.99,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-16T17:52:59.133701",
+          "history": [
+            {
+              "price": 17.99,
+              "original_price": 19.99,
+              "discount_pct": 10.0,
+              "date": "2026-12-16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dice Theme Park (Extras Deluxe)",
+      "is_new": 0,
+      "first_seen": "2026-12-16T17:52:59.128440",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61861-dice-theme-park-extras-deluxe-8436578816323.html",
+          "price": 15.0,
+          "original_price": 25.0,
+          "discount_pct": 40.0,
+          "scraped_at": "2026-12-16T17:52:59.128440",
+          "history": [
+            {
+              "price": 15.0,
+              "original_price": 25.0,
+              "discount_pct": 40.0,
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61861-dice-theme-park-extras-deluxe.html",
+          "price": 15.0,
+          "original_price": 25.0,
+          "discount_pct": 40.0,
+          "scraped_at": "2026-12-16T02:53:07.564021",
+          "history": [
+            {
+              "price": 22.5,
+              "original_price": 25.0,
+              "discount_pct": 10.0,
+              "date": "2026-11-09"
+            },
+            {
+              "price": 15.0,
+              "original_price": 25.0,
+              "discount_pct": 40.0,
+              "date": "2026-12-16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dice Theme Park",
+      "is_new": 0,
+      "first_seen": "2026-12-16T17:52:59.126223",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61860-dice-theme-park-8436578816163.html",
+          "price": 20.0,
+          "original_price": 50.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-16T17:52:59.126223",
+          "history": [
+            {
+              "price": 20.0,
+              "original_price": 50.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61860-dice-theme-park.html",
+          "price": 20.0,
+          "original_price": 50.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-16T02:53:07.567731",
+          "history": [
+            {
+              "price": 45.0,
+              "original_price": 50.0,
+              "discount_pct": 10.0,
+              "date": "2026-11-09"
+            },
+            {
+              "price": 20.0,
+              "original_price": 50.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Autobahn",
+      "is_new": 0,
+      "first_seen": "2026-12-16T17:52:56.018736",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61862-autobahn-6905223470620.html",
+          "price": 20.0,
+          "original_price": 50.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-16T17:52:56.018736",
+          "history": [
+            {
+              "price": 20.0,
+              "original_price": 50.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61862-autobahn.html",
+          "price": 44.0,
+          "original_price": 50.0,
+          "discount_pct": 12.0,
+          "scraped_at": "2026-11-09T17:23:47.465270",
+          "history": [
+            {
+              "price": 44.0,
+              "original_price": 50.0,
+              "discount_pct": 12.0,
+              "date": "2026-11-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Las Ruinas Perdidas de Arnak: Senderos Sinuosos",
+      "is_new": 0,
+      "first_seen": "2026-12-16T17:52:56.016377",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/las-ruinas-perdidas-de-arnak/62253-las-ruinas-perdidas-de-arnak-senderos-sinuosos-8436625612656.html",
+          "price": 28.8,
+          "original_price": 32.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-16T17:52:56.016377",
+          "history": [
+            {
+              "price": 28.8,
+              "original_price": 32.0,
+              "discount_pct": 10.0,
+              "date": "2026-12-16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "World Order: Un Mundo en Crisis",
+      "is_new": 0,
+      "first_seen": "2026-12-16T17:52:56.014427",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62212-world-order-un-mundo-en-crisis-8437022228778.html",
+          "price": 17.99,
+          "original_price": 19.99,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-16T17:52:56.014427",
+          "history": [
+            {
+              "price": 17.99,
+              "original_price": 19.99,
+              "discount_pct": 10.0,
+              "date": "2026-12-16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The White Castle: Boeki",
+      "is_new": 0,
+      "first_seen": "2026-12-16T17:52:56.012259",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/the-white-castle/62264-the-white-castle-boeki-8436625615251.html",
+          "price": 10.8,
+          "original_price": 12.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-16T17:52:56.012259",
+          "history": [
+            {
+              "price": 10.8,
+              "original_price": 12.0,
+              "discount_pct": 10.0,
+              "date": "2026-12-16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shugendo",
+      "is_new": 0,
+      "first_seen": "2026-12-16T17:52:56.008392",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62263-shugendo-8436625613264.html",
+          "price": 31.5,
+          "original_price": 35.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-16T17:52:56.008392",
+          "history": [
+            {
+              "price": 31.5,
+              "original_price": 35.0,
+              "discount_pct": 10.0,
+              "date": "2026-12-16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tren Relampago",
+      "is_new": 0,
+      "first_seen": "2026-12-16T17:52:56.005976",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62265-tren-relampago-8435407651678.html",
+          "price": 48.39,
+          "original_price": 54.99,
+          "discount_pct": 12.0,
+          "scraped_at": "2026-12-16T17:52:56.005976",
+          "history": [
+            {
+              "price": 48.39,
+              "original_price": 54.99,
+              "discount_pct": 12.0,
+              "date": "2026-12-16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Labyrinth Chronicles",
+      "is_new": 0,
+      "first_seen": "2026-12-16T17:52:55.995737",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62252-labyrinth-chronicles-4005556251735.html",
+          "price": 158.36,
+          "original_price": 179.95,
+          "discount_pct": 12.0,
+          "scraped_at": "2026-12-16T17:52:55.995737",
+          "history": [
+            {
+              "price": 158.36,
+              "original_price": 179.95,
+              "discount_pct": 12.0,
+              "date": "2026-12-16"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Speakeasy",
       "is_new": 0,
@@ -4468,87 +4758,6 @@
               "original_price": 40.0,
               "discount_pct": 12.0,
               "date": "2026-11-09"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Autobahn",
-      "is_new": 0,
-      "first_seen": "2026-11-09T17:23:47.465270",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61862-autobahn.html",
-          "price": 44.0,
-          "original_price": 50.0,
-          "discount_pct": 12.0,
-          "scraped_at": "2026-11-09T17:23:47.465270",
-          "history": [
-            {
-              "price": 44.0,
-              "original_price": 50.0,
-              "discount_pct": 12.0,
-              "date": "2026-11-09"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Dice Theme Park",
-      "is_new": 0,
-      "first_seen": "2026-11-09T17:23:47.463167",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61860-dice-theme-park.html",
-          "price": 20.0,
-          "original_price": 50.0,
-          "discount_pct": 60.0,
-          "scraped_at": "2026-12-16T02:53:07.567731",
-          "history": [
-            {
-              "price": 45.0,
-              "original_price": 50.0,
-              "discount_pct": 10.0,
-              "date": "2026-11-09"
-            },
-            {
-              "price": 20.0,
-              "original_price": 50.0,
-              "discount_pct": 60.0,
-              "date": "2026-12-16"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Dice Theme Park (Extras Deluxe)",
-      "is_new": 0,
-      "first_seen": "2026-11-09T17:23:47.460772",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61861-dice-theme-park-extras-deluxe.html",
-          "price": 15.0,
-          "original_price": 25.0,
-          "discount_pct": 40.0,
-          "scraped_at": "2026-12-16T02:53:07.564021",
-          "history": [
-            {
-              "price": 22.5,
-              "original_price": 25.0,
-              "discount_pct": 10.0,
-              "date": "2026-11-09"
-            },
-            {
-              "price": 15.0,
-              "original_price": 25.0,
-              "discount_pct": 40.0,
-              "date": "2026-12-16"
             }
           ]
         }
