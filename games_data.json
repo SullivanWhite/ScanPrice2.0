@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-15T03:29:42.588748",
-  "total": 2390,
-  "total_raw": 2741,
+  "generated_at": "2026-12-16T02:56:35.332559",
+  "total": 2391,
+  "total_raw": 2742,
   "games": [
+    {
+      "name": "Speakeasy",
+      "is_new": 0,
+      "first_seen": "2026-12-16T02:53:07.575125",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62261-speakeasy-8436578819607.html",
+          "price": 140.8,
+          "original_price": 160.0,
+          "discount_pct": 12.0,
+          "scraped_at": "2026-12-16T02:53:07.575125",
+          "history": [
+            {
+              "price": 140.8,
+              "original_price": 160.0,
+              "discount_pct": 12.0,
+              "date": "2026-12-16"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Black Rose: Duel Lex (+Promo)",
       "is_new": 0,
@@ -4481,16 +4504,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/otros-juegos-de-tablero/61860-dice-theme-park.html",
-          "price": 45.0,
+          "price": 20.0,
           "original_price": 50.0,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-11-09T17:23:47.463167",
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-16T02:53:07.567731",
           "history": [
             {
               "price": 45.0,
               "original_price": 50.0,
               "discount_pct": 10.0,
               "date": "2026-11-09"
+            },
+            {
+              "price": 20.0,
+              "original_price": 50.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-16"
             }
           ]
         }
@@ -4504,16 +4533,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/otros-juegos-de-tablero/61861-dice-theme-park-extras-deluxe.html",
-          "price": 22.5,
+          "price": 15.0,
           "original_price": 25.0,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-11-09T17:23:47.460772",
+          "discount_pct": 40.0,
+          "scraped_at": "2026-12-16T02:53:07.564021",
           "history": [
             {
               "price": 22.5,
               "original_price": 25.0,
               "discount_pct": 10.0,
               "date": "2026-11-09"
+            },
+            {
+              "price": 15.0,
+              "original_price": 25.0,
+              "discount_pct": 40.0,
+              "date": "2026-12-16"
             }
           ]
         }
@@ -8156,12 +8191,6 @@
           "discount_pct": 12.0,
           "scraped_at": "2026-09-24T12:40:37.196978",
           "history": [
-            {
-              "price": 52.79,
-              "original_price": 59.99,
-              "discount_pct": 12.0,
-              "date": "2026-09-15"
-            },
             {
               "price": null,
               "original_price": null,
