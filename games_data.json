@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-17T14:10:26.610978",
-  "total": 2400,
-  "total_raw": 2755,
+  "generated_at": "2026-12-18T13:47:43.337344",
+  "total": 2402,
+  "total_raw": 2757,
   "games": [
+    {
+      "name": "Exploradores de los Bosques: Cienagas Salvajes",
+      "is_new": 0,
+      "first_seen": "2026-12-18T13:44:21.848580",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/inicio/52348-exploradores-de-los-bosques-cienagas-salvajes-8437028641335.html",
+          "price": 26.06,
+          "original_price": 28.95,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-18T13:44:21.848580",
+          "history": [
+            {
+              "price": 26.06,
+              "original_price": 28.95,
+              "discount_pct": 10.0,
+              "date": "2026-12-18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Horrified: Dungeons & Dragons - Ravenloft",
+      "is_new": 0,
+      "first_seen": "2026-12-18T13:44:21.740690",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62246-horrified-dungeons-dragons-ravenloft-4005556251438.html",
+          "price": 44.0,
+          "original_price": 50.0,
+          "discount_pct": 12.0,
+          "scraped_at": "2026-12-18T13:44:21.740690",
+          "history": [
+            {
+              "price": 44.0,
+              "original_price": 50.0,
+              "discount_pct": 12.0,
+              "date": "2026-12-18"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "21 Juegos de Divertinesia",
       "is_new": 0,
@@ -5799,16 +5845,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/otros-juegos-de-tablero/46215-maharaja-8436578813711.html",
-          "price": 33.0,
+          "price": 27.5,
           "original_price": 55.0,
-          "discount_pct": 40.0,
-          "scraped_at": "2026-10-30T13:59:50.291862",
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-18T13:44:21.844054",
           "history": [
             {
               "price": 33.0,
               "original_price": 55.0,
               "discount_pct": 40.0,
               "date": "2026-10-30"
+            },
+            {
+              "price": 27.5,
+              "original_price": 55.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-18"
             }
           ]
         }
@@ -10393,16 +10445,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/otros-juegos-de-tablero/57448-pergola-5906954790347.html",
-          "price": 37.79,
+          "price": 27.0,
           "original_price": 41.99,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-08-24T08:00:50.056097",
+          "discount_pct": 35.0,
+          "scraped_at": "2026-12-18T13:44:25.013255",
           "history": [
             {
               "price": 37.79,
               "original_price": 41.99,
               "discount_pct": 10.0,
               "date": "2026-08-24"
+            },
+            {
+              "price": 27.0,
+              "original_price": 41.99,
+              "discount_pct": 35.0,
+              "date": "2026-12-18"
             }
           ]
         },
