@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:47:43.337344",
+  "generated_at": "2026-12-19T13:06:39.399056",
   "total": 2402,
   "total_raw": 2757,
   "games": [
@@ -10450,12 +10450,6 @@
           "discount_pct": 35.0,
           "scraped_at": "2026-12-18T13:44:25.013255",
           "history": [
-            {
-              "price": 37.79,
-              "original_price": 41.99,
-              "discount_pct": 10.0,
-              "date": "2026-08-24"
-            },
             {
               "price": 27.0,
               "original_price": 41.99,
