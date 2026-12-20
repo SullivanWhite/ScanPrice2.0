@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-19T13:06:39.399056",
-  "total": 2402,
-  "total_raw": 2757,
+  "generated_at": "2026-12-20T13:12:26.823256",
+  "total": 2403,
+  "total_raw": 2758,
   "games": [
+    {
+      "name": "Beast: Tokens Acrilicos",
+      "is_new": 0,
+      "first_seen": "2026-12-20T13:09:16.086572",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61113-beast-tokens-acrilicos-8437022228716.html",
+          "price": 22.46,
+          "original_price": 24.95,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-20T13:09:16.086572",
+          "history": [
+            {
+              "price": 22.46,
+              "original_price": 24.95,
+              "discount_pct": 10.0,
+              "date": "2026-12-20"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Exploradores de los Bosques: Cienagas Salvajes",
       "is_new": 0,
