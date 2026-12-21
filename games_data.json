@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-20T13:12:26.823256",
-  "total": 2403,
-  "total_raw": 2758,
+  "generated_at": "2026-12-21T16:49:25.373554",
+  "total": 2405,
+  "total_raw": 2760,
   "games": [
+    {
+      "name": "Los Mosquegatos: Caja de Accesorios",
+      "is_new": 0,
+      "first_seen": "2026-12-21T16:46:14.825597",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61709-los-mosquegatos-caja-de-accesorios-698142903244.html",
+          "price": 22.5,
+          "original_price": 25.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-21T16:46:14.825597",
+          "history": [
+            {
+              "price": 22.5,
+              "original_price": 25.0,
+              "discount_pct": 10.0,
+              "date": "2026-12-21"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Los Mosquegatitos",
+      "is_new": 0,
+      "first_seen": "2026-12-21T16:46:14.821746",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61737-los-mosquegatitos-698142880798.html",
+          "price": 18.0,
+          "original_price": 20.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-21T16:46:14.821746",
+          "history": [
+            {
+              "price": 18.0,
+              "original_price": 20.0,
+              "discount_pct": 10.0,
+              "date": "2026-12-21"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Beast: Tokens Acrilicos",
       "is_new": 0,
