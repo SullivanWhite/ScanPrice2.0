@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:49:25.373554",
+  "generated_at": "2026-12-22T14:56:57.708933",
   "total": 2405,
   "total_raw": 2760,
   "games": [
@@ -3926,16 +3926,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/otros-juegos-de-tablero/61937-delta.html",
-          "price": 57.2,
+          "price": 32.5,
           "original_price": 65.0,
-          "discount_pct": 12.0,
-          "scraped_at": "2026-11-13T15:17:34.833377",
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-22T14:53:31.571469",
           "history": [
             {
               "price": 57.2,
               "original_price": 65.0,
               "discount_pct": 12.0,
               "date": "2026-11-13"
+            },
+            {
+              "price": 32.5,
+              "original_price": 65.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-22"
             }
           ]
         }
@@ -8583,12 +8589,6 @@
           "discount_pct": 12.0,
           "scraped_at": "2026-09-24T12:40:37.196978",
           "history": [
-            {
-              "price": null,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-09-22"
-            },
             {
               "price": 47.51,
               "original_price": 53.99,
@@ -44745,16 +44745,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/otros-juegos-de-tablero/55933-tebas-8436607945666.html",
-          "price": 39.6,
+          "price": 22.5,
           "original_price": 45.0,
-          "discount_pct": 12.0,
-          "scraped_at": "2026-05-22T06:00:00.234864",
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-22T14:55:02.801342",
           "history": [
             {
               "price": 39.6,
               "original_price": 45.0,
               "discount_pct": 12.0,
               "date": "2026-05-22"
+            },
+            {
+              "price": 22.5,
+              "original_price": 45.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-22"
             }
           ]
         }
