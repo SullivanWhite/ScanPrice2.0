@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:56:57.708933",
+  "generated_at": "2026-12-23T14:48:15.050421",
   "total": 2405,
   "total_raw": 2760,
   "games": [
@@ -4966,16 +4966,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/otros-juegos-de-tablero/61890-cosmopulpo.html",
-          "price": 35.2,
+          "price": 16.0,
           "original_price": 40.0,
-          "discount_pct": 12.0,
-          "scraped_at": "2026-11-09T17:23:47.467262",
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-23T14:45:07.334769",
           "history": [
             {
               "price": 35.2,
               "original_price": 40.0,
               "discount_pct": 12.0,
               "date": "2026-11-09"
+            },
+            {
+              "price": 16.0,
+              "original_price": 40.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-23"
             }
           ]
         }
@@ -5127,16 +5133,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/otros-juegos-de-tablero/61865-prehistorias-evolucion.html",
-          "price": 13.5,
+          "price": 6.0,
           "original_price": 15.0,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-11-06T14:56:57.648688",
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-23T14:45:07.332317",
           "history": [
             {
               "price": 13.5,
               "original_price": 15.0,
               "discount_pct": 10.0,
               "date": "2026-11-06"
+            },
+            {
+              "price": 6.0,
+              "original_price": 15.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-23"
             }
           ]
         }
@@ -5874,16 +5886,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/otros-juegos-de-tablero/46650-prehistorias-8436578813902.html",
-          "price": 22.5,
+          "price": 10.0,
           "original_price": 25.0,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-10-30T13:59:50.297445",
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-23T14:45:07.324748",
           "history": [
             {
               "price": 22.5,
               "original_price": 25.0,
               "discount_pct": 10.0,
               "date": "2026-10-30"
+            },
+            {
+              "price": 10.0,
+              "original_price": 25.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-23"
             }
           ]
         }
@@ -44750,12 +44768,6 @@
           "discount_pct": 50.0,
           "scraped_at": "2026-12-22T14:55:02.801342",
           "history": [
-            {
-              "price": 39.6,
-              "original_price": 45.0,
-              "discount_pct": 12.0,
-              "date": "2026-05-22"
-            },
             {
               "price": 22.5,
               "original_price": 45.0,
