@@ -1,8 +1,235 @@
 {
-  "generated_at": "2026-12-23T14:48:15.050421",
-  "total": 2405,
-  "total_raw": 2760,
+  "generated_at": "2026-12-24T14:48:12.211173",
+  "total": 2409,
+  "total_raw": 2767,
   "games": [
+    {
+      "name": "Cosmopulpo",
+      "is_new": 0,
+      "first_seen": "2026-12-24T14:45:38.445488",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61890-cosmopulpo-8436578817658.html",
+          "price": 16.0,
+          "original_price": 40.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-24T14:45:38.445488",
+          "history": [
+            {
+              "price": 16.0,
+              "original_price": 40.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61890-cosmopulpo.html",
+          "price": 16.0,
+          "original_price": 40.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-23T14:45:07.334769",
+          "history": [
+            {
+              "price": 35.2,
+              "original_price": 40.0,
+              "discount_pct": 12.0,
+              "date": "2026-11-09"
+            },
+            {
+              "price": 16.0,
+              "original_price": 40.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-23"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Prehistorias: Evolución",
+      "is_new": 0,
+      "first_seen": "2026-12-24T14:45:38.444421",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61865-prehistorias-evolucion-8436578815999.html",
+          "price": 6.0,
+          "original_price": 15.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-24T14:45:38.444421",
+          "history": [
+            {
+              "price": 6.0,
+              "original_price": 15.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61865-prehistorias-evolucion.html",
+          "price": 6.0,
+          "original_price": 15.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-23T14:45:07.332317",
+          "history": [
+            {
+              "price": 13.5,
+              "original_price": 15.0,
+              "discount_pct": 10.0,
+              "date": "2026-11-06"
+            },
+            {
+              "price": 6.0,
+              "original_price": 15.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-23"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Delta",
+      "is_new": 0,
+      "first_seen": "2026-12-24T14:45:38.442370",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61937-delta-8436578817177.html",
+          "price": 32.5,
+          "original_price": 65.0,
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-24T14:45:38.442370",
+          "history": [
+            {
+              "price": 32.5,
+              "original_price": 65.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61937-delta.html",
+          "price": 32.5,
+          "original_price": 65.0,
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-22T14:53:31.571469",
+          "history": [
+            {
+              "price": 57.2,
+              "original_price": 65.0,
+              "discount_pct": 12.0,
+              "date": "2026-11-13"
+            },
+            {
+              "price": 32.5,
+              "original_price": 65.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Eriantys",
+      "is_new": 0,
+      "first_seen": "2026-12-24T14:45:35.257164",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62021-eriantys-8436578815555.html",
+          "price": 16.0,
+          "original_price": 40.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-24T14:45:35.257164",
+          "history": [
+            {
+              "price": 16.0,
+              "original_price": 40.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Karak: Expansión Nuevos Heroes (Sidhar/Kirima/Elspeth)",
+      "is_new": 0,
+      "first_seen": "2026-12-24T14:45:35.255486",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/karak/54278-karak-expansion-nuevos-heroes-8590228123565.html",
+          "price": 7.2,
+          "original_price": 8.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-24T14:45:35.255486",
+          "history": [
+            {
+              "price": 7.2,
+              "original_price": 8.0,
+              "discount_pct": 10.0,
+              "date": "2026-12-24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "El Señor de los Anillos: El Enfrentamiento",
+      "is_new": 0,
+      "first_seen": "2026-12-24T14:45:35.251390",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62296-el-senor-de-los-anillos-el-enfrentamiento-8435407651180.html",
+          "price": 48.39,
+          "original_price": 54.99,
+          "discount_pct": 12.0,
+          "scraped_at": "2026-12-24T14:45:35.251390",
+          "history": [
+            {
+              "price": 48.39,
+              "original_price": 54.99,
+              "discount_pct": 12.0,
+              "date": "2026-12-24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shijin",
+      "is_new": 0,
+      "first_seen": "2026-12-24T14:45:35.248571",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/inicio/62307-shijin-8435407651999.html",
+          "price": 26.99,
+          "original_price": 29.99,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-24T14:45:35.248571",
+          "history": [
+            {
+              "price": 26.99,
+              "original_price": 29.99,
+              "discount_pct": 10.0,
+              "date": "2026-12-24"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Los Mosquegatos: Caja de Accesorios",
       "is_new": 0,
@@ -3919,35 +4146,6 @@
       ]
     },
     {
-      "name": "Delta",
-      "is_new": 0,
-      "first_seen": "2026-11-13T15:17:34.833377",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61937-delta.html",
-          "price": 32.5,
-          "original_price": 65.0,
-          "discount_pct": 50.0,
-          "scraped_at": "2026-12-22T14:53:31.571469",
-          "history": [
-            {
-              "price": 57.2,
-              "original_price": 65.0,
-              "discount_pct": 12.0,
-              "date": "2026-11-13"
-            },
-            {
-              "price": 32.5,
-              "original_price": 65.0,
-              "discount_pct": 50.0,
-              "date": "2026-12-22"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "Catan: El Juego de Cartas (Mini)",
       "is_new": 0,
       "first_seen": "2026-11-13T15:17:34.829662",
@@ -4959,35 +5157,6 @@
       ]
     },
     {
-      "name": "Cosmopulpo",
-      "is_new": 0,
-      "first_seen": "2026-11-09T17:23:47.467262",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61890-cosmopulpo.html",
-          "price": 16.0,
-          "original_price": 40.0,
-          "discount_pct": 60.0,
-          "scraped_at": "2026-12-23T14:45:07.334769",
-          "history": [
-            {
-              "price": 35.2,
-              "original_price": 40.0,
-              "discount_pct": 12.0,
-              "date": "2026-11-09"
-            },
-            {
-              "price": 16.0,
-              "original_price": 40.0,
-              "discount_pct": 60.0,
-              "date": "2026-12-23"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "Librarium",
       "is_new": 0,
       "first_seen": "2026-11-09T17:23:47.456524",
@@ -5120,35 +5289,6 @@
               "original_price": 34.95,
               "discount_pct": 10.0,
               "date": "2026-11-08"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Prehistorias: Evolución",
-      "is_new": 0,
-      "first_seen": "2026-11-06T14:56:57.648688",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61865-prehistorias-evolucion.html",
-          "price": 6.0,
-          "original_price": 15.0,
-          "discount_pct": 60.0,
-          "scraped_at": "2026-12-23T14:45:07.332317",
-          "history": [
-            {
-              "price": 13.5,
-              "original_price": 15.0,
-              "discount_pct": 10.0,
-              "date": "2026-11-06"
-            },
-            {
-              "price": 6.0,
-              "original_price": 15.0,
-              "discount_pct": 60.0,
-              "date": "2026-12-23"
             }
           ]
         }
