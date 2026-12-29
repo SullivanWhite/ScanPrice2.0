@@ -1,8 +1,132 @@
 {
-  "generated_at": "2026-12-28T17:41:47.418542",
-  "total": 2409,
-  "total_raw": 2771,
+  "generated_at": "2026-12-29T15:45:27.693045",
+  "total": 2411,
+  "total_raw": 2775,
   "games": [
+    {
+      "name": "Dune Imperium: Insurreccion (+Carta promo)",
+      "is_new": 0,
+      "first_seen": "2026-12-29T15:43:39.753627",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/dune-imperium/55274-dune-imperium-insurreccion-carta-promo-8435407642164.html",
+          "price": 52.79,
+          "original_price": 59.99,
+          "discount_pct": 12.0,
+          "scraped_at": "2026-12-29T15:43:39.753627",
+          "history": [
+            {
+              "price": 52.79,
+              "original_price": 59.99,
+              "discount_pct": 12.0,
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Terraforming Mars: Expedición Ares (Cartas Promo 1)",
+      "is_new": 0,
+      "first_seen": "2026-12-29T15:43:39.750598",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/terraforming-mars-expedicion-ares/48237-terraforming-mars-expedicion-ares-cartas-promo-1-8436578818181.html",
+          "price": 7.2,
+          "original_price": 8.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-29T15:43:39.750598",
+          "history": [
+            {
+              "price": 7.2,
+              "original_price": 8.0,
+              "discount_pct": 10.0,
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Terraforming Mars: Expedición Ares (Cartas Promo 2)",
+      "is_new": 0,
+      "first_seen": "2026-12-29T15:43:39.747284",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/terraforming-mars-expedicion-ares/62027-terraforming-mars-expedicion-ares-cartas-promo-2-8436578816422.html",
+          "price": 7.2,
+          "original_price": 8.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-12-29T15:43:39.747284",
+          "history": [
+            {
+              "price": 7.2,
+              "original_price": 8.0,
+              "discount_pct": 10.0,
+              "date": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/terraforming-mars-expedicion-ares/62027-terraforming-mars-expedicion-ares-cartas-promo-2.html",
+          "price": 7.2,
+          "original_price": 8.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-11-18T16:22:23.846689",
+          "history": [
+            {
+              "price": 7.2,
+              "original_price": 8.0,
+              "discount_pct": 10.0,
+              "date": "2026-11-18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Troles y Princesas",
+      "is_new": 0,
+      "first_seen": "2026-12-29T15:42:25.511573",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61869-troles-y-princesas-8436578817252.html",
+          "price": 32.5,
+          "original_price": 65.0,
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-29T15:42:25.511573",
+          "history": [
+            {
+              "price": 32.5,
+              "original_price": 65.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/61869-troles-y-princesas.html",
+          "price": 65.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:22.718364",
+          "history": [
+            {
+              "price": 65.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Autobahn",
       "is_new": 0,
@@ -3902,29 +4026,6 @@
       ]
     },
     {
-      "name": "Terraforming Mars: Expedición Ares (Cartas Promo 2)",
-      "is_new": 0,
-      "first_seen": "2026-11-18T16:22:23.846689",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/terraforming-mars-expedicion-ares/62027-terraforming-mars-expedicion-ares-cartas-promo-2.html",
-          "price": 7.2,
-          "original_price": 8.0,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-11-18T16:22:23.846689",
-          "history": [
-            {
-              "price": 7.2,
-              "original_price": 8.0,
-              "discount_pct": 10.0,
-              "date": "2026-11-18"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "Cronicas de Drunagor: La Era de la Oscuridad - El Ascenso del Dragon no muerto",
       "is_new": 0,
       "first_seen": "2026-11-18T16:22:20.778522",
@@ -5297,16 +5398,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/otros-juegos-de-tablero/61943-sabana-park.html",
-          "price": 31.5,
+          "price": 17.5,
           "original_price": 35.0,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-11-09T17:23:44.389718",
+          "discount_pct": 50.0,
+          "scraped_at": "2026-12-29T15:42:25.502959",
           "history": [
             {
               "price": 31.5,
               "original_price": 35.0,
               "discount_pct": 10.0,
               "date": "2026-11-09"
+            },
+            {
+              "price": 17.5,
+              "original_price": 35.0,
+              "discount_pct": 50.0,
+              "date": "2026-12-29"
             }
           ]
         }
@@ -5649,29 +5756,6 @@
           "history": [
             {
               "price": 45.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Troles y Princesas",
-      "is_new": 0,
-      "first_seen": "2026-11-04T15:20:22.718364",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/otros-juegos-de-tablero/61869-troles-y-princesas.html",
-          "price": 65.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:22.718364",
-          "history": [
-            {
-              "price": 65.0,
               "original_price": null,
               "discount_pct": null,
               "date": "2026-11-04"
@@ -59601,16 +59685,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/hidden-games-escena-del-crimen/60243-hidden-games-escena-del-crimen-una-travesia-fatal-4260686491592.html",
-          "price": 21.51,
-          "original_price": 23.9,
+          "price": 22.41,
+          "original_price": 24.9,
           "discount_pct": 10.0,
-          "scraped_at": "2026-05-22T05:58:46.686550",
+          "scraped_at": "2026-12-29T15:43:39.744181",
           "history": [
             {
               "price": 21.51,
               "original_price": 23.9,
               "discount_pct": 10.0,
               "date": "2026-05-22"
+            },
+            {
+              "price": 22.41,
+              "original_price": 24.9,
+              "discount_pct": 10.0,
+              "date": "2026-12-29"
             }
           ]
         }
