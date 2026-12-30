@@ -1,8 +1,86 @@
 {
-  "generated_at": "2026-12-29T15:45:27.693045",
+  "generated_at": "2026-12-30T15:01:16.010862",
   "total": 2411,
-  "total_raw": 2775,
+  "total_raw": 2777,
   "games": [
+    {
+      "name": "Terraforming Mars: Expedición Ares - Descubrimiento",
+      "is_new": 0,
+      "first_seen": "2026-12-30T14:59:18.625702",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/terraforming-mars-expedicion-ares/62028-terraforming-mars-expedicion-ares-descubrimiento-8436578816064.html",
+          "price": 9.0,
+          "original_price": 15.0,
+          "discount_pct": 40.0,
+          "scraped_at": "2026-12-30T14:59:18.625702",
+          "history": [
+            {
+              "price": 9.0,
+              "original_price": 15.0,
+              "discount_pct": 40.0,
+              "date": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/terraforming-mars-expedicion-ares/62028-terraforming-mars-expedicion-ares-descubrimiento.html",
+          "price": 13.5,
+          "original_price": 15.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-11-18T16:22:20.761143",
+          "history": [
+            {
+              "price": 13.5,
+              "original_price": 15.0,
+              "discount_pct": 10.0,
+              "date": "2026-11-18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Terraforming Mars: Expedición Ares - Cimientos",
+      "is_new": 0,
+      "first_seen": "2026-12-30T14:57:59.380485",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/terraforming-mars-expedicion-ares/61858-terraforming-mars-expedicion-ares-cimientos-8436578816071.html",
+          "price": 8.0,
+          "original_price": 20.0,
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-30T14:57:59.380485",
+          "history": [
+            {
+              "price": 8.0,
+              "original_price": 20.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/terraforming-mars-expedicion-ares/61858-terraforming-mars-expedicion-ares-cimientos.html",
+          "price": 18.0,
+          "original_price": 20.0,
+          "discount_pct": 10.0,
+          "scraped_at": "2026-11-04T15:20:19.535237",
+          "history": [
+            {
+              "price": 18.0,
+              "original_price": 20.0,
+              "discount_pct": 10.0,
+              "date": "2026-11-04"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Dune Imperium: Insurreccion (+Carta promo)",
       "is_new": 0,
@@ -34,16 +112,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/terraforming-mars-expedicion-ares/48237-terraforming-mars-expedicion-ares-cartas-promo-1-8436578818181.html",
-          "price": 7.2,
+          "price": 3.0,
           "original_price": 8.0,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-12-29T15:43:39.750598",
+          "discount_pct": 62.0,
+          "scraped_at": "2026-12-30T14:57:59.373742",
           "history": [
             {
               "price": 7.2,
               "original_price": 8.0,
               "discount_pct": 10.0,
               "date": "2026-12-29"
+            },
+            {
+              "price": 3.0,
+              "original_price": 8.0,
+              "discount_pct": 62.0,
+              "date": "2026-12-30"
             }
           ]
         }
@@ -57,16 +141,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/terraforming-mars-expedicion-ares/62027-terraforming-mars-expedicion-ares-cartas-promo-2-8436578816422.html",
-          "price": 7.2,
+          "price": 3.0,
           "original_price": 8.0,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-12-29T15:43:39.747284",
+          "discount_pct": 62.0,
+          "scraped_at": "2026-12-30T14:57:59.376414",
           "history": [
             {
               "price": 7.2,
               "original_price": 8.0,
               "discount_pct": 10.0,
               "date": "2026-12-29"
+            },
+            {
+              "price": 3.0,
+              "original_price": 8.0,
+              "discount_pct": 62.0,
+              "date": "2026-12-30"
             }
           ]
         },
@@ -4164,29 +4254,6 @@
       ]
     },
     {
-      "name": "Terraforming Mars: Expedición Ares - Descubrimiento",
-      "is_new": 0,
-      "first_seen": "2026-11-18T16:22:20.761143",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/terraforming-mars-expedicion-ares/62028-terraforming-mars-expedicion-ares-descubrimiento.html",
-          "price": 13.5,
-          "original_price": 15.0,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-11-18T16:22:20.761143",
-          "history": [
-            {
-              "price": 13.5,
-              "original_price": 15.0,
-              "discount_pct": 10.0,
-              "date": "2026-11-18"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "Boss Fighters QR",
       "is_new": 0,
       "first_seen": "2026-11-18T16:20:44.361992",
@@ -5758,29 +5825,6 @@
               "price": 45.0,
               "original_price": null,
               "discount_pct": null,
-              "date": "2026-11-04"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Terraforming Mars: Expedición Ares - Cimientos",
-      "is_new": 0,
-      "first_seen": "2026-11-04T15:20:19.535237",
-      "prices": [
-        {
-          "source": "mathom",
-          "url": "https://mathom.es/es/terraforming-mars-expedicion-ares/61858-terraforming-mars-expedicion-ares-cimientos.html",
-          "price": 18.0,
-          "original_price": 20.0,
-          "discount_pct": 10.0,
-          "scraped_at": "2026-11-04T15:20:19.535237",
-          "history": [
-            {
-              "price": 18.0,
-              "original_price": 20.0,
-              "discount_pct": 10.0,
               "date": "2026-11-04"
             }
           ]
@@ -45166,16 +45210,22 @@
         {
           "source": "mathom",
           "url": "https://mathom.es/es/terraforming-mars-expedicion-ares/48158-terraforming-mars-expedicion-ares-8436578814312.html",
-          "price": 37.84,
+          "price": 17.0,
           "original_price": 43.0,
-          "discount_pct": 12.0,
-          "scraped_at": "2026-05-22T06:00:00.224538",
+          "discount_pct": 60.0,
+          "scraped_at": "2026-12-30T14:57:59.382957",
           "history": [
             {
               "price": 37.84,
               "original_price": 43.0,
               "discount_pct": 12.0,
               "date": "2026-05-22"
+            },
+            {
+              "price": 17.0,
+              "original_price": 43.0,
+              "discount_pct": 60.0,
+              "date": "2026-12-30"
             }
           ]
         }
@@ -59690,12 +59740,6 @@
           "discount_pct": 10.0,
           "scraped_at": "2026-12-29T15:43:39.744181",
           "history": [
-            {
-              "price": 21.51,
-              "original_price": 23.9,
-              "discount_pct": 10.0,
-              "date": "2026-05-22"
-            },
             {
               "price": 22.41,
               "original_price": 24.9,
