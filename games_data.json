@@ -1,8 +1,660 @@
 {
-  "generated_at": "2026-12-30T15:01:16.010862",
-  "total": 2411,
-  "total_raw": 2777,
+  "generated_at": "2026-12-31T15:14:50.675223",
+  "total": 2414,
+  "total_raw": 2781,
   "games": [
+    {
+      "name": "-10%",
+      "is_new": 0,
+      "first_seen": "2026-12-31T15:13:42.393573",
+      "prices": [
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60862-las-ruinas-perdidas-de-arnak-senderos-sinuosos.html",
+          "price": 32.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-12-31T15:13:42.393573",
+          "history": [
+            {
+              "price": 32.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60516-molly-house-castellano.html",
+          "price": 80.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-10T15:32:26.642661",
+          "history": [
+            {
+              "price": 80.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60517-pax-pamir-castellano.html",
+          "price": 89.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-10T15:32:26.640525",
+          "history": [
+            {
+              "price": 89.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60518-leaders-castellano.html",
+          "price": 24.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-10T15:32:26.638326",
+          "history": [
+            {
+              "price": 24.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60519-double-seven-castellano.html",
+          "price": 28.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-10T15:32:26.636185",
+          "history": [
+            {
+              "price": 28.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60523-aleph-marut-tag-pack.html",
+          "price": 40.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-10T15:32:26.633848",
+          "history": [
+            {
+              "price": 40.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60524-husam-spec-ops.html",
+          "price": 45.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-10T15:32:26.631728",
+          "history": [
+            {
+              "price": 45.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60525-jsa-shindenbutai-action-pack.html",
+          "price": 90.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-10T15:32:26.629399",
+          "history": [
+            {
+              "price": 90.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60526-kaizoku-spec-ops.html",
+          "price": 45.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-10T15:32:26.627336",
+          "history": [
+            {
+              "price": 45.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60527-stormo-spec-ops.html",
+          "price": 45.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-10T15:32:26.625321",
+          "history": [
+            {
+              "price": 45.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60528-aide.html",
+          "price": 25.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-10T15:32:26.623161",
+          "history": [
+            {
+              "price": 25.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60529-beasteed-riders.html",
+          "price": 70.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-10T15:32:26.620948",
+          "history": [
+            {
+              "price": 70.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60530-contender.html",
+          "price": 25.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-10T15:32:26.618110",
+          "history": [
+            {
+              "price": 25.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/es/60531-hersir-tattooist.html",
+          "price": 35.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-10T15:32:26.615090",
+          "history": [
+            {
+              "price": 35.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-10"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60516-molly-house-castellano.html",
+          "price": 80.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-05T15:22:26.651777",
+          "history": [
+            {
+              "price": 80.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-05"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60517-pax-pamir-castellano.html",
+          "price": 89.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-05T15:22:26.650061",
+          "history": [
+            {
+              "price": 89.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-05"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60518-leaders-castellano.html",
+          "price": 24.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-05T15:22:26.648379",
+          "history": [
+            {
+              "price": 24.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-05"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60519-double-seven-castellano.html",
+          "price": 28.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-05T15:22:26.646585",
+          "history": [
+            {
+              "price": 28.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-05"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60523-aleph-marut-tag-pack.html",
+          "price": 40.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-05T15:22:26.644773",
+          "history": [
+            {
+              "price": 40.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-05"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60524-husam-spec-ops.html",
+          "price": 45.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-05T15:22:26.643029",
+          "history": [
+            {
+              "price": 45.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-05"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60525-jsa-shindenbutai-action-pack.html",
+          "price": 90.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-05T15:22:26.641233",
+          "history": [
+            {
+              "price": 90.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-05"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60526-kaizoku-spec-ops.html",
+          "price": 45.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-05T15:22:26.639534",
+          "history": [
+            {
+              "price": 45.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-05"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60527-stormo-spec-ops.html",
+          "price": 45.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-05T15:22:26.637793",
+          "history": [
+            {
+              "price": 45.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-05"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60528-aide.html",
+          "price": 25.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-05T15:22:26.635933",
+          "history": [
+            {
+              "price": 25.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-05"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60529-beasteed-riders.html",
+          "price": 70.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-05T15:22:26.633808",
+          "history": [
+            {
+              "price": 70.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-05"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60530-contender.html",
+          "price": 25.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-05T15:22:26.631759",
+          "history": [
+            {
+              "price": 25.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-05"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60531-hersir-tattooist.html",
+          "price": 35.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-05T15:22:26.629425",
+          "history": [
+            {
+              "price": 35.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-05"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60453-kingdom-crossing-castellano.html",
+          "price": 39.95,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:42.004731",
+          "history": [
+            {
+              "price": 39.95,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60471-ayo-gurkhali-gurkha-starter-army.html",
+          "price": 125.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:41.971003",
+          "history": [
+            {
+              "price": 125.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60472-gyrkha-heavy-weapons-platoon.html",
+          "price": 36.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:41.969083",
+          "history": [
+            {
+              "price": 36.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60473-gurkha-6-pounder-anti-tank-gun.html",
+          "price": 26.5,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:41.967341",
+          "history": [
+            {
+              "price": 26.5,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60474-gurkha-weapons-teams.html",
+          "price": 19.0,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:41.965505",
+          "history": [
+            {
+              "price": 19.0,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60475-gurkha-hq.html",
+          "price": 14.5,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:41.962825",
+          "history": [
+            {
+              "price": 14.5,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60476-gurkha-platoon-commanders.html",
+          "price": 14.5,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:41.960859",
+          "history": [
+            {
+              "price": 14.5,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60481-concept-stories.html",
+          "price": 31.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:41.957540",
+          "history": [
+            {
+              "price": 31.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
+            }
+          ]
+        },
+        {
+          "source": "goblintrader",
+          "url": "https://goblintrader.es/60482-raindrops.html",
+          "price": 24.99,
+          "original_price": null,
+          "discount_pct": null,
+          "scraped_at": "2026-11-04T15:20:41.953629",
+          "history": [
+            {
+              "price": 24.99,
+              "original_price": null,
+              "discount_pct": null,
+              "date": "2026-11-04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gundam Assemble: Deluxe Set 01",
+      "is_new": 0,
+      "first_seen": "2026-12-31T15:13:12.385209",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/gundam-assemble/62226-gundam-assemble-deluxe-set-01-4573102743206.html",
+          "price": 87.99,
+          "original_price": 99.99,
+          "discount_pct": 12.0,
+          "scraped_at": "2026-12-31T15:13:12.385209",
+          "history": [
+            {
+              "price": 87.99,
+              "original_price": 99.99,
+              "discount_pct": 12.0,
+              "date": "2026-12-31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Duelo de Meloch",
+      "is_new": 0,
+      "first_seen": "2026-12-31T15:11:53.757062",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62209-duelo-de-meloch-8436625619006.html",
+          "price": 44.0,
+          "original_price": 50.0,
+          "discount_pct": 12.0,
+          "scraped_at": "2026-12-31T15:11:53.757062",
+          "history": [
+            {
+              "price": 44.0,
+              "original_price": 50.0,
+              "discount_pct": 12.0,
+              "date": "2026-12-31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "World Order",
+      "is_new": 0,
+      "first_seen": "2026-12-31T15:11:53.752955",
+      "prices": [
+        {
+          "source": "mathom",
+          "url": "https://mathom.es/es/otros-juegos-de-tablero/62211-world-order-8437022228754.html",
+          "price": 57.19,
+          "original_price": 64.99,
+          "discount_pct": 12.0,
+          "scraped_at": "2026-12-31T15:11:53.752955",
+          "history": [
+            {
+              "price": 57.19,
+              "original_price": 64.99,
+              "discount_pct": 12.0,
+              "date": "2026-12-31"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Terraforming Mars: Expedición Ares - Descubrimiento",
       "is_new": 0,
@@ -4758,573 +5410,6 @@
               "original_price": 44.99,
               "discount_pct": 12.0,
               "date": "2026-11-11"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "-10%",
-      "is_new": 0,
-      "first_seen": "2026-11-10T15:32:26.642661",
-      "prices": [
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60516-molly-house-castellano.html",
-          "price": 80.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-10T15:32:26.642661",
-          "history": [
-            {
-              "price": 80.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-10"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60517-pax-pamir-castellano.html",
-          "price": 89.99,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-10T15:32:26.640525",
-          "history": [
-            {
-              "price": 89.99,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-10"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60518-leaders-castellano.html",
-          "price": 24.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-10T15:32:26.638326",
-          "history": [
-            {
-              "price": 24.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-10"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60519-double-seven-castellano.html",
-          "price": 28.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-10T15:32:26.636185",
-          "history": [
-            {
-              "price": 28.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-10"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60523-aleph-marut-tag-pack.html",
-          "price": 40.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-10T15:32:26.633848",
-          "history": [
-            {
-              "price": 40.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-10"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60524-husam-spec-ops.html",
-          "price": 45.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-10T15:32:26.631728",
-          "history": [
-            {
-              "price": 45.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-10"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60525-jsa-shindenbutai-action-pack.html",
-          "price": 90.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-10T15:32:26.629399",
-          "history": [
-            {
-              "price": 90.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-10"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60526-kaizoku-spec-ops.html",
-          "price": 45.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-10T15:32:26.627336",
-          "history": [
-            {
-              "price": 45.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-10"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60527-stormo-spec-ops.html",
-          "price": 45.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-10T15:32:26.625321",
-          "history": [
-            {
-              "price": 45.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-10"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60528-aide.html",
-          "price": 25.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-10T15:32:26.623161",
-          "history": [
-            {
-              "price": 25.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-10"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60529-beasteed-riders.html",
-          "price": 70.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-10T15:32:26.620948",
-          "history": [
-            {
-              "price": 70.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-10"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60530-contender.html",
-          "price": 25.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-10T15:32:26.618110",
-          "history": [
-            {
-              "price": 25.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-10"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/es/60531-hersir-tattooist.html",
-          "price": 35.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-10T15:32:26.615090",
-          "history": [
-            {
-              "price": 35.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-10"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60516-molly-house-castellano.html",
-          "price": 80.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-05T15:22:26.651777",
-          "history": [
-            {
-              "price": 80.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-05"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60517-pax-pamir-castellano.html",
-          "price": 89.99,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-05T15:22:26.650061",
-          "history": [
-            {
-              "price": 89.99,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-05"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60518-leaders-castellano.html",
-          "price": 24.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-05T15:22:26.648379",
-          "history": [
-            {
-              "price": 24.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-05"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60519-double-seven-castellano.html",
-          "price": 28.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-05T15:22:26.646585",
-          "history": [
-            {
-              "price": 28.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-05"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60523-aleph-marut-tag-pack.html",
-          "price": 40.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-05T15:22:26.644773",
-          "history": [
-            {
-              "price": 40.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-05"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60524-husam-spec-ops.html",
-          "price": 45.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-05T15:22:26.643029",
-          "history": [
-            {
-              "price": 45.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-05"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60525-jsa-shindenbutai-action-pack.html",
-          "price": 90.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-05T15:22:26.641233",
-          "history": [
-            {
-              "price": 90.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-05"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60526-kaizoku-spec-ops.html",
-          "price": 45.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-05T15:22:26.639534",
-          "history": [
-            {
-              "price": 45.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-05"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60527-stormo-spec-ops.html",
-          "price": 45.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-05T15:22:26.637793",
-          "history": [
-            {
-              "price": 45.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-05"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60528-aide.html",
-          "price": 25.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-05T15:22:26.635933",
-          "history": [
-            {
-              "price": 25.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-05"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60529-beasteed-riders.html",
-          "price": 70.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-05T15:22:26.633808",
-          "history": [
-            {
-              "price": 70.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-05"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60530-contender.html",
-          "price": 25.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-05T15:22:26.631759",
-          "history": [
-            {
-              "price": 25.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-05"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60531-hersir-tattooist.html",
-          "price": 35.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-05T15:22:26.629425",
-          "history": [
-            {
-              "price": 35.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-05"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60453-kingdom-crossing-castellano.html",
-          "price": 39.95,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:42.004731",
-          "history": [
-            {
-              "price": 39.95,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60471-ayo-gurkhali-gurkha-starter-army.html",
-          "price": 125.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:41.971003",
-          "history": [
-            {
-              "price": 125.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60472-gyrkha-heavy-weapons-platoon.html",
-          "price": 36.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:41.969083",
-          "history": [
-            {
-              "price": 36.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60473-gurkha-6-pounder-anti-tank-gun.html",
-          "price": 26.5,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:41.967341",
-          "history": [
-            {
-              "price": 26.5,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60474-gurkha-weapons-teams.html",
-          "price": 19.0,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:41.965505",
-          "history": [
-            {
-              "price": 19.0,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60475-gurkha-hq.html",
-          "price": 14.5,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:41.962825",
-          "history": [
-            {
-              "price": 14.5,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60476-gurkha-platoon-commanders.html",
-          "price": 14.5,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:41.960859",
-          "history": [
-            {
-              "price": 14.5,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60481-concept-stories.html",
-          "price": 31.99,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:41.957540",
-          "history": [
-            {
-              "price": 31.99,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
-            }
-          ]
-        },
-        {
-          "source": "goblintrader",
-          "url": "https://goblintrader.es/60482-raindrops.html",
-          "price": 24.99,
-          "original_price": null,
-          "discount_pct": null,
-          "scraped_at": "2026-11-04T15:20:41.953629",
-          "history": [
-            {
-              "price": 24.99,
-              "original_price": null,
-              "discount_pct": null,
-              "date": "2026-11-04"
             }
           ]
         }
@@ -45215,12 +45300,6 @@
           "discount_pct": 60.0,
           "scraped_at": "2026-12-30T14:57:59.382957",
           "history": [
-            {
-              "price": 37.84,
-              "original_price": 43.0,
-              "discount_pct": 12.0,
-              "date": "2026-05-22"
-            },
             {
               "price": 17.0,
               "original_price": 43.0,
